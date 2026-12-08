@@ -1,0 +1,50 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated models and outputs
+models/
+outputs/
+*.pkl
+*.joblib
+*.log
+
+# ZIP archives
+*.zip
+
+# API credentials
+.env
+.env.*
+!.env.example
+secrets.toml
+.streamlit/secrets.toml
+
+# SQLite database
+*.db
+*.sqlite
+*.sqlite3
+*-wal
+*-shm
+*-journal
+
+# Live traffic data
+*_traffic_live.csv
+live_audit_results_*/
+
+# Original dataset (until license is verified)
+Banglore_traffic_Dataset.csv
+
+# Research documents
+*.pdf
+*.tex
+*.bib
+*.docx
+
+# VS Code
+.vscode/

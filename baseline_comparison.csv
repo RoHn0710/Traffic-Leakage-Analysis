@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,Training Time (s)
+Logistic Regression,0.6253,0.4986,0.6253,0.5474,0.019
+Random Forest,0.6672,0.6303,0.6672,0.6016,1.115
+Gradient Boosting (XGBoost fallback),0.6678,0.6286,0.6678,0.6324,13.218

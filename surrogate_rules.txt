@@ -1,0 +1,49 @@
+Surrogate fidelity to final model: 0.8596
+Surrogate accuracy vs true labels: 0.6779
+
+|--- Pedestrian and Cyclist Count <= 147.50
+|   |--- Area_enc <= 5.50
+|   |   |--- Area_enc <= 0.50
+|   |   |   |--- Incident Reports <= 1.50
+|   |   |   |   |--- class: Moderate
+|   |   |   |--- Incident Reports >  1.50
+|   |   |   |   |--- class: Severe
+|   |   |--- Area_enc >  0.50
+|   |   |   |--- Incident Reports <= 0.50
+|   |   |   |   |--- class: Critical
+|   |   |   |--- Incident Reports >  0.50
+|   |   |   |   |--- class: Critical
+|   |--- Area_enc >  5.50
+|   |   |--- Incident Reports <= 1.50
+|   |   |   |--- Incident Reports <= 0.50
+|   |   |   |   |--- class: Moderate
+|   |   |   |--- Incident Reports >  0.50
+|   |   |   |   |--- class: Moderate
+|   |   |--- Incident Reports >  1.50
+|   |   |   |--- Area_enc <= 6.50
+|   |   |   |   |--- class: Critical
+|   |   |   |--- Area_enc >  6.50
+|   |   |   |   |--- class: Severe
+|--- Pedestrian and Cyclist Count >  147.50
+|   |--- Area_enc <= 3.50
+|   |   |--- Pedestrian and Cyclist Count <= 222.50
+|   |   |   |--- Area_enc <= 2.50
+|   |   |   |   |--- class: Mild
+|   |   |   |--- Area_enc >  2.50
+|   |   |   |   |--- class: Mild
+|   |   |--- Pedestrian and Cyclist Count >  222.50
+|   |   |   |--- Traffic Signal Compliance <= 86.12
+|   |   |   |   |--- class: Mild
+|   |   |   |--- Traffic Signal Compliance >  86.12
+|   |   |   |   |--- class: Mild
+|   |--- Area_enc >  3.50
+|   |   |--- Area_enc <= 5.50
+|   |   |   |--- Parking Usage <= 60.10
+|   |   |   |   |--- class: Moderate
+|   |   |   |--- Parking Usage >  60.10
+|   |   |   |   |--- class: Moderate
+|   |   |--- Area_enc >  5.50
+|   |   |   |--- Parking Usage <= 89.52
+|   |   |   |   |--- class: Mild
+|   |   |   |--- Parking Usage >  89.52
+|   |   |   |   |--- class: Mild
