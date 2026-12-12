@@ -1,0 +1,13 @@
+Regime,Feature set,Accuracy %,Macro F1
+Random 5-fold,Model A (proxies + context),98.0,0.8947
+Random 5-fold,Model B (context only),73.11,0.4212
+Random 5-fold,Model B without time features,73.11,0.4212
+Random 5-fold,Proxies only,98.0,0.8947
+Temporal 80/20,Model A (proxies + context),100.0,1.0
+Temporal 80/20,Model B (context only),75.0,0.4286
+Temporal 80/20,Model B without time features,75.0,0.4286
+Temporal 80/20,Proxies only,100.0,1.0
+Grouped-by-road 5-fold,Model A (proxies + context),88.89,0.8314
+Grouped-by-road 5-fold,Model B (context only),71.11,0.413
+Grouped-by-road 5-fold,Model B without time features,71.11,0.413
+Grouped-by-road 5-fold,Proxies only,88.89,0.8314

@@ -1,0 +1,25 @@
+LIVE DATA ANALYSIS (Chennai_traffic_live.csv)
+rows=48  majority baseline=85.42%
+
+Random 5-fold
+  Model A (proxies + context)      acc= 98.00%  macroF1=0.8947
+  Model B (context only)           acc= 73.11%  macroF1=0.4212
+  Model B without time features    acc= 73.11%  macroF1=0.4212
+  Proxies only                     acc= 98.00%  macroF1=0.8947
+  A - B gap: 24.89 points
+
+Temporal 80/20
+  Model A (proxies + context)      acc=100.00%  macroF1=1.0000
+  Model B (context only)           acc= 75.00%  macroF1=0.4286
+  Model B without time features    acc= 75.00%  macroF1=0.4286
+  Proxies only                     acc=100.00%  macroF1=1.0000
+  A - B gap: 25.00 points
+
+Grouped-by-road 5-fold
+  Model A (proxies + context)      acc= 88.89%  macroF1=0.8314
+  Model B (context only)           acc= 71.11%  macroF1=0.4130
+  Model B without time features    acc= 71.11%  macroF1=0.4130
+  Proxies only                     acc= 88.89%  macroF1=0.8314
+  A - B gap: 17.78 points
+
+Note: Congestion Level is derived from speed, so Model A is leaking by construction here. The informative number is how far Model B beats the majority baseline, and how much of that comes from time-of-day features.
